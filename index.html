@@ -1,117 +1,89 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio - Rodrigo Castillo</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background-color: #0d0d0d;
-      color: #ffffff;
-    }
-
-    header {
-      background: #111;
-      padding: 20px;
-      text-align: center;
-      font-size: 1.5rem;
-      font-weight: bold;
-      border-bottom: 2px solid #333;
-    }
-
-    section {
-      padding: 40px 20px;
-      max-width: 900px;
-      margin: auto;
-    }
-
-    h2 {
-      border-left: 4px solid #00e0ff;
-      padding-left: 10px;
-    }
-
-    .project-card {
-      background: #1a1a1a;
-      padding: 20px;
-      margin: 20px 0;
-      border-radius: 10px;
-      border: 1px solid #333;
-    }
-
-    .contact a {
-      color: #00e0ff;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    .tech-list {
-      background: #141414;
-      padding: 10px;
-      border-radius: 8px;
-      display: inline-block;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <title>Rodrigo Castillo | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {font-family: Arial, Helvetica, sans-serif; margin:0; background:#f4f6f8; color:#333;}
+        header {background:#1f2937; color:#fff; padding:40px 20px; text-align:center;}
+        section {max-width:900px; margin:auto; padding:40px 20px;}
+        h2 {border-bottom:2px solid #e5e7eb; padding-bottom:10px;}
+        .project {background:#fff; padding:20px; margin-bottom:20px; border-radius:8px;
+                  box-shadow:0 2px 6px rgba(0,0,0,0.08);}
+        footer {background:#1f2937; color:#fff; text-align:center; padding:20px;}
+        a {color:#2563eb; text-decoration:none;}
+        a:hover {text-decoration:underline;}
+    </style>
 </head>
 <body>
 
-  <header>
-    Rodrigo Castillo – Portfolio
-  </header>
+<header>
+    <h1>Rodrigo Castillo</h1>
+    <p>Estudiante de Ingeniería en Informática | Backend & Software Development</p>
+</header>
 
-  <section id="about">
-    <h2>Sobre mí</h2>
-    <p>
-      Soy estudiante de Ingeniería en Informática. Me interesa el desarrollo backend, las APIs y la inteligencia artificial.
-      Trabajo con Java, Python, C, C++, y Arduino.
-    </p>
-  </section>
+<section>
+<h2>Sobre mí</h2>
+<p>
+Soy estudiante de Ingeniería en Informática con interés en el desarrollo backend, APIs
+y sistemas basados en inteligencia artificial. Trabajo con Java, Python, C, C++ y Arduino.
+</p>
+</section>
 
-  <section id="projects">
-    <h2>Proyectos</h2>
+<section>
+<h2>Proyectos Académicos</h2>
 
-    <div class="project-card">
-      <h3>Administración de pedidos</h3>
-      <p>
-        Programa que recibe combos desde un archivo de texto, los carga en memoria y permite al usuario realizar pedidos.
-        Al finalizar, genera un archivo backup con toda la información de pedidos. Se utilizaron listas enlazadas,
-        abstracción, manejo de archivos y estructuras dinámicas.
-      </p>
-      <p><strong>Tecnología:</strong> C#</p>
-      <p><strong>Herramientas:</strong> CodeBlocks</p>
-    </div>
+<div class="project">
+<h3>Administración de pedidos</h3>
+<p>Gestión de pedidos cargados desde archivos de texto con generación de backups.</p>
+<p><strong>Tecnologías:</strong> C#</p>
+</div>
 
-    <div class="project-card">
-      <h3>Gestión de proyectos</h3>
-      <p>
-        Programa que carga recursos desde un archivo de texto y permite crear, modificar y eliminar proyectos según la
-        disponibilidad de recursos y personal. Implementa interfaces, hashmaps, colecciones y manejo de archivos.
-      </p>
-      <p><strong>Tecnología:</strong> Java</p>
-      <p><strong>Herramientas:</strong> NetBeans</p>
-    </div>
+<div class="project">
+<h3>Gestión de proyectos</h3>
+<p>Administración de proyectos empresariales considerando recursos y personal.</p>
+<p><strong>Tecnologías:</strong> Java</p>
+</div>
 
-    <div class="project-card">
-      <h3>Gestión de reservas</h3>
-      <p>
-        Modelado UML de un sistema de gestión de reservas de canchas de fútbol. Incluye diagrama de clases, casos de uso,
-        especificaciones y modelado de relaciones.
-      </p>
-      <p><strong>Tecnologías:</strong> UML</p>
-      <p><strong>Herramientas:</strong> Visual Paradigm</p>
-    </div>
+<div class="project">
+<h3>Gestión de reservas</h3>
+<p>Modelado UML para un sistema de reservas de canchas de fútbol.</p>
+<p><strong>Herramientas:</strong> Visual Paradigm</p>
+</div>
+</section>
 
-  </section>
+<section>
+<h2>Proyectos – Curso Python (Cursor / Santander)</h2>
 
-  <section id="contact">
-    <h2>Contacto</h2>
-    <div class="contact">
-      <p><strong>Email:</strong> <a href="mailto:rodrigogabriel007rgc@gmail.com">rodrigogabriel007rgc@gmail.com</a></p>
-      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/rodrigo-castillo-7416593a0/">Perfil LinkedIn</a></p>
-      <p><strong>Workana:</strong> Perfil en proceso</p>
-    </div>
-  </section>
+<div class="project">
+<h3>Gestor de tareas</h3>
+<p>Aplicación web simple con Flask para gestionar tareas.</p>
+<p><strong>Tecnologías:</strong> Python, Flask</p>
+</div>
+
+<div class="project">
+<h3>Análisis de ventas</h3>
+<p>Pipeline de análisis de datos de ventas a partir de archivos CSV.</p>
+<p><strong>Tecnologías:</strong> Python</p>
+</div>
+
+<div class="project">
+<h3>Editor de notas</h3>
+<p>Aplicación de escritorio para crear y editar notas usando Tkinter.</p>
+<p><strong>Tecnologías:</strong> Python, Tkinter</p>
+</div>
+</section>
+
+<section>
+<h2>Contacto</h2>
+<p>Email: rodrigogabriel007rgc@gmail.com</p>
+<p>LinkedIn: https://www.linkedin.com/in/rodrigo-castillo-7416593a0/</p>
+</section>
+
+<footer>
+<p>© 2025 Rodrigo Castillo</p>
+</footer>
 
 </body>
 </html>
